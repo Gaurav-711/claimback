@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#131811"><meta name="description" content="Send ClaimBack a message about a mistake, a translation or an idea. No name or email needed.">
+<title>Contact ClaimBack | ClaimBack</title>
+<link rel="canonical" href="https://claimback-ten-lovat.vercel.app/contact/">
+<link rel="alternate" hreflang="en" href="https://claimback-ten-lovat.vercel.app/contact/">
+<link rel="alternate" hreflang="hi" href="https://claimback-ten-lovat.vercel.app/hi/contact/">
+<link rel="alternate" hreflang="bn" href="https://claimback-ten-lovat.vercel.app/bn/contact/">
+<link rel="alternate" hreflang="x-default" href="https://claimback-ten-lovat.vercel.app/contact/">
+<meta property="og:type" content="article"><meta property="og:title" content="Contact ClaimBack"><meta property="og:description" content="Send ClaimBack a message about a mistake, a translation or an idea. No name or email needed."><meta property="og:url" content="https://claimback-ten-lovat.vercel.app/contact/"><meta property="og:image" content="https://claimback-ten-lovat.vercel.app/img/family.webp">
+<link rel="icon" href="/symbol.svg">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/img/logo-180.png"><meta name="apple-mobile-web-app-title" content="ClaimBack">
+<script src="/app.js"></script>
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/theme.css"><link rel="stylesheet" href="/guides.css">
+
+</head><body class="guidePage">
+<div class="gScene gBackdrop" aria-hidden="true"><img class="daylight" alt="" src="/img/walk.webp"><img class="evening" alt="" src="/img/walk-night.webp" loading="lazy"></div>
+<div class="gTop"><a class="logo" href="/?lang=en"><svg class="brandmark" viewBox="0 0 42 40" fill="none" aria-hidden="true"><path d="M31 5H19a15 15 0 0 0 0 30h8" stroke="currentColor" stroke-width="7.5"/><path d="M41 15H20a5 5 0 0 0 0 10h14v11" stroke="currentColor" stroke-width="7.5"/></svg>ClaimBack</a><nav class="gLangs" aria-label="Language"><a href="/contact/" lang="en" hreflang="en" aria-current="page">English</a><a href="/hi/contact/" lang="hi" hreflang="hi">हिंदी</a><a href="/bn/contact/" lang="bn" hreflang="bn">বাংলা</a></nav></div>
+<main class="gMain">
+<nav class="gCrumb"><a href="/?lang=en">Home</a> / Contact</nav>
+<h1>Tell us what to <em>fix</em></h1><p class="gIntro">Found a mistake, a confusing line or something that does not work? Write to us here. We do not ask who you are, so we cannot reply.</p>
+<form class="gGlass gForm" id="contact" method="post" action="/api/contact" novalidate data-empty="Please write a message first." data-failed="We could not send it. Your message is still here, so please try again later." data-sending="Sending">
+<fieldset><legend>What is it about?</legend><div class="gTopics"><label><input type="radio" name="topic" value="mistake" checked><span>Wrong information</span></label><label><input type="radio" name="topic" value="language"><span>Translation</span></label><label><input type="radio" name="topic" value="broken"><span>Something does not work</span></label><label><input type="radio" name="topic" value="idea"><span>An idea or anything else</span></label></div></fieldset>
+<label class="gLabel" for="message">Your message</label><p class="gHint" id="messageHint">Please leave out names, phone numbers, policy or claim numbers, and medical details.</p>
+<textarea id="message" name="message" rows="7" maxlength="2000" required aria-describedby="messageHint contactNote"></textarea>
+<div class="gTrap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="gNote" id="contactNote" role="alert"></p>
+<button class="gButton" type="submit">Send message</button><p class="gHint">Only your message, its topic, the page language and the date are saved, in private storage. They are deleted automatically after 60 days.</p></form>
+<section class="gGlass" id="contactThanks" hidden><h2 tabindex="-1">Thank you</h2><p>Your message has been sent.</p></section>
+<section class="gGlass"><h2>Need help with a claim?</h2><p>We cannot look into a claim from here. Your insurer, then the Insurance Ombudsman, can.</p><p><a class="gLink" href="/guides/health-claim-rejected/">What to do after a rejection</a></p></section>
+
+</main>
+<footer class="gFoot"><p>This is general guidance, not legal advice. Your policy wording decides your cover.</p><a href="/?lang=en">ClaimBack</a> · <a href="/guides/">Insurance guides</a> · <a href="/about/">About us</a> · <a href="/contact/">Contact</a></footer>
+<script src="/contact.js" defer></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
+</body></html>

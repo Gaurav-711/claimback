@@ -1,0 +1,54 @@
+{
+  "id": "/",
+  "name": "ClaimBack",
+  "short_name": "ClaimBack",
+  "description": "বাতিল হওয়া স্বাস্থ্যবিমার দাবি বুঝুন ও আবেদন লিখুন। বিনামূল্যে, লগইন ছাড়া।",
+  "lang": "bn",
+  "start_url": "/?app=bn",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#131811",
+  "theme_color": "#131811",
+  "icons": [
+    {
+      "src": "/img/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logo-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "আবেদন শুরু করুন",
+      "url": "/?app=bn#start",
+      "icons": [
+        {
+          "src": "/img/logo-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "দাবি দেখুন",
+      "url": "/?app=bn#track",
+      "icons": [
+        {
+          "src": "/img/logo-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

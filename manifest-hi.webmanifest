@@ -1,0 +1,54 @@
+{
+  "id": "/",
+  "name": "ClaimBack",
+  "short_name": "ClaimBack",
+  "description": "खारिज हुए स्वास्थ्य बीमा दावे को समझें और अपील लिखें। मुफ़्त, बिना लॉगिन।",
+  "lang": "hi",
+  "start_url": "/?app=hi",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#131811",
+  "theme_color": "#131811",
+  "icons": [
+    {
+      "src": "/img/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logo-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "अपील शुरू करें",
+      "url": "/?app=hi#start",
+      "icons": [
+        {
+          "src": "/img/logo-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "मामला देखें",
+      "url": "/?app=hi#track",
+      "icons": [
+        {
+          "src": "/img/logo-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

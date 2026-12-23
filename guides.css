@@ -1,0 +1,50 @@
+/* Static guide pages: the same dark glass over a landscape as the rest of the site */
+.guidePage{background:#0f1c16;color:#fffdf3;min-height:100vh}
+[data-theme=night] .guidePage{background:#0a1823}
+.gScene{overflow:hidden}
+.gScene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gBackdrop{position:fixed;inset:0;z-index:-1}
+.gBackdrop:after{content:"";position:absolute;inset:0;background:linear-gradient(#07130eb8,#0b1812e0 60%,#0b1812f0)}
+[data-theme=night] .gBackdrop:after{background:linear-gradient(#061420c2,#081823e6 60%,#081823f2)}
+.gTop{display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(1060px,90%);margin:auto;padding:24px 0}
+.gTop .logo{display:flex;align-items:center;text-decoration:none}
+.gLangs{display:flex;gap:4px;padding:4px;border-radius:40px;background:#ffffff14;border:1px solid #ffffff40;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.gLangs a{display:flex;align-items:center;min-height:36px;padding:0 14px;border-radius:30px;color:#fffdf3;text-decoration:none;font-size:.94rem}
+.gLangs a:hover{background:#ffffff1f}.gLangs a[aria-current]{background:var(--amber);color:#131b15;font-weight:700}
+.gMain{width:min(820px,90%);margin:auto;padding:clamp(24px,5vw,64px) 0 30px}
+.gMain h1{font-size:clamp(2.3rem,5.4vw,4.1rem);line-height:1.08;margin:14px 0 20px}.gMain h1 em{color:var(--gold)}
+html:not([lang=en]) .gMain h1{font-size:clamp(2rem,4.5vw,3.3rem);line-height:1.28}
+.gIntro{font-size:clamp(1.12rem,1.6vw,1.32rem);line-height:1.55;color:#eef4ef;max-width:38em;margin-bottom:30px}
+.gKicker,.gCrumb{font-size:.92rem;color:#c9d6cc}.gMain .gCrumb{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:7px;margin:0;padding:0}.gCrumb a{color:inherit}
+.gGlass{margin:16px 0;padding:clamp(21px,3vw,34px);border-radius:24px;background:#ffffff12;border:1px solid #ffffff33;backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3)}
+.gGlass h2{font-size:clamp(1.4rem,2.5vw,1.8rem);line-height:1.2;letter-spacing:-.03em;margin-bottom:12px;color:#fffdf3}
+html:not([lang=en]) .gGlass h2{font-size:clamp(1.3rem,2.3vw,1.65rem);line-height:1.35}html:not([lang=en]) .gMore{font-size:1.4rem}
+.gGlass p{line-height:1.62;color:#e4ece6}.gGlass p+p,.gGlass ul+p{margin-top:12px}
+.gGlass :is(ul,ol){margin:12px 0 0;padding-left:22px}.gGlass li{margin:9px 0;line-height:1.56;color:#e4ece6}.gGlass li::marker{color:var(--gold);font-weight:700}
+.gTable table{width:100%;border-collapse:collapse;text-align:left}
+.gTable :is(th,td){padding:13px 14px 13px 0;vertical-align:top;line-height:1.5;border-bottom:1px solid #ffffff24;color:#e4ece6}
+.gTable thead th{color:var(--gold);font-size:1.08rem}.gTable tbody th{width:25%;color:#fffdf3}.gTable tbody tr:last-child>*{border-bottom:0}
+.gCta{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:36px;border-color:#ffda7180}
+.gButton{display:inline-flex;align-items:center;gap:10px;flex:none;min-height:54px;padding:0 26px;border-radius:40px;background:var(--amber);color:#131b15;font-weight:700;text-decoration:none}.gButton:hover{background:var(--gold)}
+.gForm fieldset{border:0;padding:0;margin:0 0 24px;min-width:0}.gForm legend,.gLabel{display:block;padding:0;margin-bottom:12px;font-weight:700;font-size:1.08rem;color:#fffdf3}.gLabel{margin-bottom:4px}
+.gTopics{display:flex;flex-wrap:wrap;gap:10px}.gTopics label{position:relative;cursor:pointer}.gTopics input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.gTopics span{display:flex;align-items:center;min-height:46px;padding:8px 18px;border-radius:30px;background:#ffffff0f;border:1px solid #ffffff4d;color:#fffdf3}.gTopics label:hover span{border-color:var(--amber)}.gTopics :checked+span{background:var(--amber);border-color:var(--amber);color:#131b15;font-weight:700}.gTopics :focus-visible+span{outline:3px solid #e59e11;outline-offset:3px}
+.gForm textarea{display:block;width:100%;min-height:170px;margin-top:12px;padding:15px 17px;border-radius:17px;border:1px solid #ffffff73;background:#07130e8c;color:#fffdf3;font:inherit;line-height:1.55;resize:vertical}.gForm textarea:focus-visible{outline:3px solid #e59e11;outline-offset:2px}
+.gForm .gHint{font-size:.94rem;color:#c9d6cc}.gForm .gButton{border:0;margin:14px 0 18px;font:inherit;font-weight:700;cursor:pointer}.gForm .gButton:disabled{opacity:.6;cursor:default}.gForm .gNote{margin-top:12px;color:#ffb4a2}.gNote:empty{display:none}
+.gTrap{position:absolute;left:-9999px}.gLink{color:var(--gold);text-underline-offset:3px}.gForm[hidden],#contactThanks[hidden]{display:none}#contactThanks h2:focus{outline:0}
+.gSources{font-size:.9rem;line-height:1.6;color:#c9d6cc;margin-top:24px}.gSources a,.gFoot a{color:var(--gold);text-underline-offset:3px}
+.gMore{font-size:1.5rem;letter-spacing:-.03em;margin:40px 0 14px}
+.gCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.gCard{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:190px;border-radius:24px;overflow:hidden;color:#fffdf3;text-decoration:none;border:1px solid #ffffff40}
+.gCard .gScene{position:absolute;inset:0;z-index:-1}.gCard img{transition:transform .9s var(--curve)}.gCard:hover img{transform:scale(1.05)}
+.gCard>span{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin:10px;padding:13px 16px;border-radius:17px;font-weight:700;background:#14231cb8;border:1px solid #ffffff3d;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.gCard:hover>span{border-color:var(--amber)}
+.guidePage a:focus-visible{outline:3px solid #e59e11;outline-offset:3px}
+.gFoot,[data-theme=night] .gFoot{background:none}.gFoot{display:block;width:min(820px,90%);margin:auto;padding:24px 0 44px;font-size:.92rem;color:#c9d6cc;min-height:0}.gFoot p{margin-bottom:8px}
+@media(max-width:640px){
+ .gLangs a{padding:0 10px;font-size:.88rem}.gTop{padding:18px 0;gap:8px}.gTop .logo{font-size:1.3rem}
+ .gCta{flex-direction:column;align-items:stretch}.gButton{justify-content:center}
+ .gTable thead{display:none}.gTable :is(tr,th,td){display:block;width:auto!important;border:0;padding:0}.gTable tbody tr{padding:14px 0;border-bottom:1px solid #ffffff24}.gTable tbody tr:last-child{border:0}
+ .gTable td{margin-top:8px}.gTable td:before{content:attr(data-label);display:block;font-size:.86rem;font-weight:700;color:var(--gold)}
+}
+@media(prefers-reduced-motion:reduce){.gCard img{transition:none}}

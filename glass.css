@@ -1,0 +1,118 @@
+/* Glass appeal steps: the sample flow and "Start my appeal" pages share the menu's dark glass look.
+   Forest green by day, midnight blue at night. The sample letter stays on light paper. */
+@media screen{
+body.workPage{--glass:#ffffff0f;--glassEdge:#ffffff2e;--glassHover:#ffffff1c;--soft:#c9d6cc;--bright:#fffdf3;
+ background:radial-gradient(ellipse 80% 60% at 85% 0%,#2a4a37,transparent 70%),radial-gradient(ellipse 70% 60% at 30% 100%,#1d3a2b,transparent 70%),#0f1c16;min-height:100vh;color:var(--bright)}
+[data-theme=night] body.workPage{background:radial-gradient(ellipse 80% 60% at 85% 0%,#1d3a55,transparent 70%),radial-gradient(ellipse 70% 60% at 30% 100%,#13304a,transparent 70%),#0a1823}
+body.workPage header.inside{background:#0d1913cc}
+[data-theme=night] body.workPage header.inside{background:#091823cc}
+body.workPage .artside:after{background:linear-gradient(90deg,transparent 60%,#0f1c1699)}
+body.workPage .form h1,body.workPage .form h3{color:var(--bright)}
+body.workPage :is(.lead,.form p,.form li,.form summary){color:#dfe8e1}
+body.workPage :is(.fine,.form .fine,.form .disclaimer,.file small,.form span.fine){color:var(--soft)}
+body.workPage .backIcon{border-color:#ffffff40;color:var(--bright);background:#ffffff0a}
+body.workPage .backIcon:hover{background:var(--amber);border-color:var(--amber);color:#131b15}
+body.workPage .meter{background:#ffffff26}body.workPage .meter i{background:var(--amber)}
+body.workPage :is(.reasonBtn,.panel,.notice,.file,.choice,textarea,.money span,.load,.outline){background:var(--glass);border:1px solid var(--glassEdge);color:var(--bright);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3)}
+body.workPage .load{border-style:dashed;border-color:#ffffff4d}
+body.workPage :is(.reasonBtn,.choice,.file,.outline):hover{background:var(--glassHover);border-color:var(--amber)}
+body.workPage .choice:has(:checked){background:#ffcf4321;border-color:var(--amber)}
+body.workPage :is(.check,.choice) input{accent-color:var(--amber)}
+body.workPage .notice{background:#7fc39014;border-color:#9fd1a83d}
+body.workPage .example{background:#ffcf4326;color:#ffe39a;border:1px solid #ffcf4359}
+body.workPage .tile{background:#ffffff14;color:var(--bright)}
+body.workPage .file[aria-pressed=true] .tile{background:var(--amber);color:#131b15}
+body.workPage .money input{background:transparent;color:var(--bright)}
+body.workPage .money input::placeholder{color:#93a596}
+body.workPage .money span:focus-within,body.workPage .choice:has(:focus-visible){outline:2px solid var(--amber)}
+body.workPage textarea{color:var(--bright)}
+body.workPage .form .primary{background:var(--amber);color:#131b15}
+body.workPage .form .primary:before{background:#fff6d6}
+body.workPage .form .primary:disabled{background:#ffffff1f;color:#aab8ad}
+body.workPage :is(.back,.link,.textlink,.buttons button){color:var(--bright)}
+body.workPage :is(.back,.link,.textlink,.buttons button):hover{color:var(--gold)}
+body.workPage .quote2{color:var(--bright);border-left-color:var(--amber)}
+body.workPage .rowline{border-color:#ffffff1f}
+body.workPage .form details{border-color:#ffffff26}
+body.workPage .result{background:#ffcf4329;color:#ffe39a}body.workPage .result.y{background:#7fc3902e;color:#bfe8c6}
+/* The sample letter keeps its paper look so it reads like a real letter. */
+body.workPage .letter.panel{background:#fbfaf3;color:#131b15;border-color:#fbfaf3;backdrop-filter:none}
+body.workPage .letter.panel p{color:#131b15}
+body.workPage .claimDetails legend{color:var(--gold)}
+[data-theme=night] body.workPage{--glass:#ffffff0d}
+}
+
+/* Custom dropdowns inside glass popups (native lists can't be styled on phones). */
+.dropdown{position:relative}
+.dropdown>button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;font:inherit;color:#fffdf3;background:#ffffff0f;border:1px solid #ffffff38;border-radius:18px;padding:14px 18px;margin:7px 0;font-size:1.06rem}
+.dropdown>button:hover,.dropdown>button[aria-expanded=true]{border-color:var(--amber)}
+.dropdown>button:focus-visible{outline:2px solid var(--amber);outline-offset:1px}
+.dropdown>button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dropdown>button.empty span{color:#a9b9ad}
+.dropdown>button svg{flex:none;transition:transform .3s var(--curve);color:var(--gold)}
+.dropdown>button[aria-expanded=true] svg{transform:rotate(180deg)}
+.dropdown ul{list-style:none;margin:0 0 8px;padding:6px;max-height:min(46vh,320px);overflow-y:auto;border-radius:18px;background:linear-gradient(160deg,#20332aee,#132119f2);border:1px solid #ffffff38;box-shadow:0 18px 50px #0009;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);scrollbar-width:thin;scrollbar-color:#ffffff47 transparent;animation:lift .3s var(--curve)}
+[data-theme=night] .dropdown ul{background:linear-gradient(160deg,#16324aee,#0c1f2ff2)}
+.dropdown li{padding:11px 14px;border-radius:12px;cursor:pointer;color:#eef4ef;font-size:1rem;line-height:1.35;display:flex;justify-content:space-between;gap:10px}
+.dropdown li[aria-selected=true]{color:var(--gold);font-weight:700}
+.dropdown li.active,.dropdown li:hover{background:#ffffff1a}
+.ddField{margin-top:16px;display:block}.ddField>span{display:block;font-size:1rem}
+#portrait{touch-action:pan-y pinch-zoom;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+
+/* Saved appeals: tabs on the tracker and the list on "Start my appeal" */
+.caseTabs{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.caseTabs button{display:flex;flex-direction:column;align-items:flex-start;gap:1px;max-width:260px;padding:9px 16px;border-radius:16px;color:#fffdf3;background:#ffffff14;border:1px solid #ffffff40;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:.95rem;text-align:left;overflow:hidden;text-overflow:ellipsis;transition:background .25s,border-color .25s}
+.caseTabs button small{font-size:.76rem;opacity:.75}
+.caseTabs button:hover{border-color:var(--amber)}
+.caseTabs button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#131b15}
+.caseTabs .newCase{flex-direction:row;align-items:center;gap:7px;border-style:dashed;align-self:stretch}
+.savedList{display:grid;gap:8px;margin-top:12px}
+.savedList .outline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0;text-align:left;border-radius:16px;padding:12px 16px}
+.savedList small{display:block;font-size:.82rem;opacity:.75}
+
+/* Deadlines card on the tracker */
+.deadlineCard{grid-column:1/-1;padding:clamp(23px,2.15vw,38px);display:grid;gap:16px}
+.deadlineList{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.deadlineList li{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 18px;border-radius:16px;background:var(--subtle)}
+.deadlineList li p{font-size:.9rem;color:var(--secondary);margin-top:2px}
+.deadlineList li>span{display:flex;flex-direction:column;align-items:flex-end;text-align:right;flex:none}
+.deadlineList em{font-family:DM,HI,BN,sans-serif;letter-spacing:0;font-style:normal;font-size:.86rem;color:var(--complete);font-weight:700}
+.deadlineList li.past{opacity:.6}
+.deadlineCard .fine{font-size:.86rem;color:var(--secondary)}
+.dateFields{display:flex;flex-wrap:wrap;gap:12px}
+.dateField{display:flex;flex-direction:column;gap:5px;font-size:.88rem;color:var(--secondary)}
+.dateField input{font:inherit;font-size:1rem;color:var(--ink);background:var(--subtle);border:1px solid var(--line);border-radius:12px;padding:9px 12px;color-scheme:light dark}
+@media(max-width:600px){.deadlineList li{flex-direction:column;align-items:flex-start;gap:6px}.deadlineList li>span{align-items:flex-start;text-align:left;flex-direction:row;gap:10px}.caseTabs button{max-width:100%}}
+/* Reading the user's own documents (ai.js) */
+.aiBtn{border-color:var(--amber,#c0a453)!important}
+.aiBtn .aiArt{display:grid;place-items:center;width:54px;height:52px;border-radius:11px;background:var(--amber,#ffcf43);color:#131b15;flex:none}
+.aiBtn .aiLabel{margin-left:0!important}
+.aiBtn small{display:block;font-size:.9rem;color:var(--soft,#64705f);letter-spacing:0;margin-top:3px}
+.orPick{margin:18px 0 4px}
+.aiSlot{margin:14px 0}
+.aiSlot .file{margin-bottom:6px}
+.aiList{list-style:none;padding:0;margin:0 0 6px}
+.aiList li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 6px 6px 14px;border-radius:12px;background:#ffffff0d;margin:4px 0;font-size:.95rem;overflow-wrap:anywhere}
+.aiList small{color:var(--soft,#64705f);margin-left:6px}
+.aiDrop{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:inherit;background:transparent;border:1px solid #ffffff30}
+.aiDrop:hover{border-color:var(--amber,#c0a453)}
+.aiStatus{display:flex;align-items:center;gap:12px}
+.aiSpin{width:20px;height:20px;border-radius:50%;border:3px solid #ffffff33;border-top-color:var(--amber,#ffcf43);animation:aiSpin .9s linear infinite;flex:none}
+@keyframes aiSpin{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.aiSpin{animation-duration:3s}}
+.aiPanel ul{margin:6px 0 0 20px}
+.aiPanel h3{margin-top:16px;font-size:1.1rem}
+.aiCite{margin:12px 0;gap:12px}
+.aiCite q{display:block;font-style:italic;margin:4px 0;color:var(--bright,inherit)}
+.aiCite small{display:block;color:var(--soft,#64705f)}
+/* Where and how to send it */
+dialog .sendHead{font-size:1.08rem;font-weight:700;margin:26px 0 4px;color:#fffdf3;letter-spacing:-.01em}
+dialog .sendWay summary{display:flex;align-items:center;gap:14px}
+dialog .sendWay summary>span{flex:1}
+dialog .sendArt{display:inline-flex;flex:none;width:54px;height:41px;padding:6px 8px;border-radius:12px;background:#ffffff14;color:#e6efe8}
+dialog .sendArt svg{width:100%;height:100%;margin:0!important;transform:none!important}
+dialog .sendWay ol{margin:0 0 16px;padding-left:22px}
+dialog .sendWay li{margin:7px 0;line-height:1.45}
+dialog .proofNote,dialog .helpCard{margin-top:16px}
+dialog .proofNote .outline{display:flex;align-items:center;justify-content:center;gap:8px}
+.aiWait{display:flex;align-items:center;gap:10px;margin-top:12px}.aiWait .aiSpin{flex:none;width:16px;height:16px;border-width:2px}
